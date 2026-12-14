@@ -374,11 +374,12 @@ flowchart LR
 
 ---
 
+
 ## ◈ 06 / CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vickysharma07&bg_color=0d1117&color=a78bfa&line=22d3ee&point=ffffff&area=true&hide_border=true"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vickysharma07&theme=tokyonight"/>
 
 </div>
 
@@ -395,6 +396,7 @@ flowchart LR
 </div>
 
 ---
+
 
 
 ## ◈ 07 / ENGINEERING DEVELOPMENT ROADMAP
