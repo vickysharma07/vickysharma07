@@ -382,7 +382,7 @@ flowchart LR
 
 </div>
 
-<!-- Enable after running the snake workflow successfully.
+### Contribution Snake
 
 <div align="center">
 
@@ -394,9 +394,8 @@ flowchart LR
 
 </div>
 
--->
-
 ---
+
 
 ## ◈ 07 / ENGINEERING DEVELOPMENT ROADMAP
 
