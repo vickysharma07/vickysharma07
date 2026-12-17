@@ -5,9 +5,6 @@ name: Update GitHub Activity
   workflow_dispatch: {}
   schedule:
     - cron: '0 */6 * * *'
-  push:
-    branches:
-      - main
 
 permissions:
   contents: write
@@ -18,12 +15,102 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
-      - name: Update recent activity
-        uses: jamesgeorge007/github-activity-readme@master
+      - name: Generate recent activity
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          MAX_LINES: 7
-          COMMIT_MSG: "Update recent GitHub activity"
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 <<'PY'
+          import json
+          import urllib.request
+          import os
+          import re
+          from pathlib import Path
+
+          username = "vickysharma07"
+
+          url = f"https://api.github.com/users/{username}/events/public?per_page=100"
+
+          request = urllib.request.Request(url, headers={
+              "Authorization": f"Bearer {os.environ['GH_TOKEN']}",
+              "Accept": "application/vnd.github+json",
+              "User-Agent": username
+          })
+
+          with urllib.request.urlopen(request) as response:
+              events = json.load(response)
+
+          activities = []
+
+          for event in events:
+              repo = event["repo"]["name"]
+              kind = event["type"]
+              payload = event.get("payload", {})
+              link = f"https://github.com/{repo}"
+
+              if repo == f"{username}/{username}":
+                  continue
+
+              if kind == "PushEvent":
+                  action = "⬆️ Pushed commits to"
+              elif kind == "CreateEvent":
+                  action = "✨ Created a repository or branch in"
+              elif kind == "PullRequestEvent":
+                  action = "🔀 " + payload.get("action", "").capitalize() + " a pull request in"
+              elif kind == "IssuesEvent":
+                  action = "📌 " + payload.get("action", "").capitalize() + " an issue in"
+              elif kind == "IssueCommentEvent":
+                  action = "💬 Commented in"
+              elif kind == "WatchEvent":
+                  action = "⭐ Starred"
+              elif kind == "ForkEvent":
+                  action = "🍴 Forked"
+              else:
+                  continue
+
+              activities.append(f"{action} [{repo}]({link})")
+
+              if len(activities) == 7:
+                  break
+
+          if activities:
+              content = "\n".join(
+                  f"{i}. {item}"
+                  for i, item in enumerate(activities, 1)
+              )
+          else:
+              content = "No recent public activity available."
+
+          path = Path("README.md")
+          readme = path.read_text(encoding="utf-8")
+
+          pattern = r"<!--START_SECTION:activity-->.*?<!--END_SECTION:activity-->"
+
+          replacement = (
+              "<!--START_SECTION:activity-->\n\n"
+              + content +
+              "\n\n<!--END_SECTION:activity-->"
+          )
+
+          updated, count = re.subn(
+              pattern, lambda _: replacement,
+              readme, flags=re.S
+          )
+
+          if count != 1:
+              raise RuntimeError("Activity markers missing or duplicated")
+
+          path.write_text(updated, encoding="utf-8")
+          print(content)
+          PY
+
+      - name: Commit activity
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Update recent GitHub activity"
+            git push
+          fi
