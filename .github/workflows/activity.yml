@@ -52,20 +52,34 @@ jobs:
               if repo == f"{username}/{username}":
                   continue
 
+              if kind == "WatchEvent":
+                  continue
+
               if kind == "PushEvent":
                   action = "⬆️ Pushed commits to"
+
               elif kind == "CreateEvent":
-                  action = "✨ Created a repository or branch in"
+                  ref_type = payload.get("ref_type", "repository")
+                  action = f"✨ Created {ref_type} in"
+
               elif kind == "PullRequestEvent":
                   action = "🔀 " + payload.get("action", "").capitalize() + " a pull request in"
+
               elif kind == "IssuesEvent":
                   action = "📌 " + payload.get("action", "").capitalize() + " an issue in"
+
               elif kind == "IssueCommentEvent":
-                  action = "💬 Commented in"
-              elif kind == "WatchEvent":
-                  continue
+                  action = "💬 Commented on an issue or pull request in"
+
               elif kind == "ForkEvent":
                   action = "🍴 Forked"
+
+              elif kind == "PullRequestReviewEvent":
+                  action = "🔍 Reviewed a pull request in"
+
+              elif kind == "ReleaseEvent":
+                  action = "🚀 " + payload.get("action", "").capitalize() + " a release in"
+
               else:
                   continue
 
@@ -80,7 +94,7 @@ jobs:
                   for i, item in enumerate(activities, 1)
               )
           else:
-              content = "No recent public activity available."
+              content = "No recent development activity available."
 
           path = Path("README.md")
           readme = path.read_text(encoding="utf-8")
@@ -94,8 +108,10 @@ jobs:
           )
 
           updated, count = re.subn(
-              pattern, lambda _: replacement,
-              readme, flags=re.S
+              pattern,
+              lambda _: replacement,
+              readme,
+              flags=re.S
           )
 
           if count != 1:
@@ -109,7 +125,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           git add README.md
+
           if ! git diff --cached --quiet; then
             git commit -m "Update recent GitHub activity"
             git push
