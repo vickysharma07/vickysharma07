@@ -63,7 +63,7 @@ jobs:
               elif kind == "IssueCommentEvent":
                   action = "💬 Commented in"
               elif kind == "WatchEvent":
-                  action = "⭐ Starred"
+                  continue
               elif kind == "ForkEvent":
                   action = "🍴 Forked"
               else:
