@@ -29,12 +29,9 @@ I am Vicky Sharma, an aspiring Software Engineer and Information Technology unde
 <!--START_SECTION:activity-->
 
 1. ⬆️ Pushed commits to [vickysharma07/PayGrid](https://github.com/vickysharma07/PayGrid)
-2. ⭐ Starred [om0819/Pizza-Sales](https://github.com/om0819/Pizza-Sales)
-3. ⭐ Starred [om0819/travel-trace](https://github.com/om0819/travel-trace)
-4. ⭐ Starred [om0819/Replastix](https://github.com/om0819/Replastix)
-5. ⭐ Starred [om0819/samwada](https://github.com/om0819/samwada)
-6. ⭐ Starred [om0819/KeralaVoyage](https://github.com/om0819/KeralaVoyage)
-7. ⭐ Starred [om0819/dukaan](https://github.com/om0819/dukaan)
+2. ⬆️ Pushed commits to [vickysharma07/AthliX](https://github.com/vickysharma07/AthliX)
+3. ✨ Created branch in [vickysharma07/AthliX](https://github.com/vickysharma07/AthliX)
+4. ✨ Created branch in [vickysharma07/Matching-engine](https://github.com/vickysharma07/Matching-engine)
 
 <!--END_SECTION:activity-->
 
