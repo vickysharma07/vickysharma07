@@ -1,15 +1,15 @@
 
 ### Hey There! 👋
 
-<a href="https://www.linkedin.com/in/vicky-sharma-884513397/">
-  <img align="left" alt="LinkedIn" width="24px" src="https://cdn.simpleicons.org/linkedin/0A66C2"/>
-</a>
-
-<a href="https://github.com/vickysharma07">
-  <img align="left" alt="GitHub" width="24px" src="https://cdn.simpleicons.org/github/808080"/>
-</a>
-
-<br/><br/>
+<p>
+  <a href="https://www.linkedin.com/in/vicky-sharma-884513397/">
+    <img alt="LinkedIn" width="25" height="25" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/vickysharma07">
+    <img alt="GitHub" width="25" height="25" src="https://cdn.simpleicons.org/github/808080"/>
+  </a>
+</p>
 
 I am Vicky Sharma, an aspiring Software Engineer and Information Technology undergraduate at ABES Institute of Technology, Ghaziabad. I enjoy building reliable software systems and solving real-world engineering problems.
 
