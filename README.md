@@ -28,12 +28,13 @@ I am Vicky Sharma, an aspiring Software Engineer and Information Technology unde
 
 <!--START_SECTION:activity-->
 
-1. 📌 Opened an issue in [dbpedia/kg-catalog](https://github.com/dbpedia/kg-catalog)
-2. 🍴 Forked [dbpedia/kg-catalog](https://github.com/dbpedia/kg-catalog)
-3. ⬆️ Pushed commits to [vickysharma07/PayGrid](https://github.com/vickysharma07/PayGrid)
-4. ⬆️ Pushed commits to [vickysharma07/AthliX](https://github.com/vickysharma07/AthliX)
-5. ✨ Created branch in [vickysharma07/AthliX](https://github.com/vickysharma07/AthliX)
-6. ✨ Created branch in [vickysharma07/Matching-engine](https://github.com/vickysharma07/Matching-engine)
+1. ⬆️ Pushed commits to [vickysharma07/Twiggy](https://github.com/vickysharma07/Twiggy)
+2. 📌 Opened an issue in [dbpedia/kg-catalog](https://github.com/dbpedia/kg-catalog)
+3. 🍴 Forked [dbpedia/kg-catalog](https://github.com/dbpedia/kg-catalog)
+4. ⬆️ Pushed commits to [vickysharma07/PayGrid](https://github.com/vickysharma07/PayGrid)
+5. ⬆️ Pushed commits to [vickysharma07/AthliX](https://github.com/vickysharma07/AthliX)
+6. ✨ Created branch in [vickysharma07/AthliX](https://github.com/vickysharma07/AthliX)
+7. ✨ Created branch in [vickysharma07/Matching-engine](https://github.com/vickysharma07/Matching-engine)
 
 <!--END_SECTION:activity-->
 
