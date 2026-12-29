@@ -28,12 +28,12 @@ I am Vicky Sharma, an aspiring Software Engineer and Information Technology unde
 
 <!--START_SECTION:activity-->
 
-1. 🍴 Forked [HSF/phoenix](https://github.com/HSF/phoenix)
-2. ⬆️ Pushed commits to [vickysharma07/Twiggy](https://github.com/vickysharma07/Twiggy)
+1. 💬 Commented on an issue or pull request in [HSF/phoenix](https://github.com/HSF/phoenix)
+2. 🍴 Forked [HSF/phoenix](https://github.com/HSF/phoenix)
 3. ⬆️ Pushed commits to [vickysharma07/Twiggy](https://github.com/vickysharma07/Twiggy)
 4. ⬆️ Pushed commits to [vickysharma07/Twiggy](https://github.com/vickysharma07/Twiggy)
-5. ⬆️ Pushed commits to [vickysharma07/PayGrid](https://github.com/vickysharma07/PayGrid)
-6. ⬆️ Pushed commits to [vickysharma07/Twiggy](https://github.com/vickysharma07/Twiggy)
+5. ⬆️ Pushed commits to [vickysharma07/Twiggy](https://github.com/vickysharma07/Twiggy)
+6. ⬆️ Pushed commits to [vickysharma07/PayGrid](https://github.com/vickysharma07/PayGrid)
 7. ⬆️ Pushed commits to [vickysharma07/Twiggy](https://github.com/vickysharma07/Twiggy)
 
 <!--END_SECTION:activity-->
