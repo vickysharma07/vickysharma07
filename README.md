@@ -28,13 +28,13 @@ I am Vicky Sharma, an aspiring Software Engineer and Information Technology unde
 
 <!--START_SECTION:activity-->
 
-1. ⬆️ Pushed commits to [vickysharma07/Twiggy](https://github.com/vickysharma07/Twiggy)
+1. 🍴 Forked [HSF/phoenix](https://github.com/HSF/phoenix)
 2. ⬆️ Pushed commits to [vickysharma07/Twiggy](https://github.com/vickysharma07/Twiggy)
 3. ⬆️ Pushed commits to [vickysharma07/Twiggy](https://github.com/vickysharma07/Twiggy)
-4. ⬆️ Pushed commits to [vickysharma07/PayGrid](https://github.com/vickysharma07/PayGrid)
-5. ⬆️ Pushed commits to [vickysharma07/Twiggy](https://github.com/vickysharma07/Twiggy)
+4. ⬆️ Pushed commits to [vickysharma07/Twiggy](https://github.com/vickysharma07/Twiggy)
+5. ⬆️ Pushed commits to [vickysharma07/PayGrid](https://github.com/vickysharma07/PayGrid)
 6. ⬆️ Pushed commits to [vickysharma07/Twiggy](https://github.com/vickysharma07/Twiggy)
-7. 📌 Opened an issue in [dbpedia/kg-catalog](https://github.com/dbpedia/kg-catalog)
+7. ⬆️ Pushed commits to [vickysharma07/Twiggy](https://github.com/vickysharma07/Twiggy)
 
 <!--END_SECTION:activity-->
 
