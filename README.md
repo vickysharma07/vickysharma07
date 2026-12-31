@@ -28,12 +28,12 @@ I am Vicky Sharma, an aspiring Software Engineer and Information Technology unde
 
 <!--START_SECTION:activity-->
 
-1. 📌 Opened an issue in [HSF/phoenix](https://github.com/HSF/phoenix)
-2. 📌 Labeled an issue in [HSF/phoenix](https://github.com/HSF/phoenix)
-3. 💬 Commented on an issue or pull request in [HSF/phoenix](https://github.com/HSF/phoenix)
-4. 🍴 Forked [HSF/phoenix](https://github.com/HSF/phoenix)
-5. ⬆️ Pushed commits to [vickysharma07/Twiggy](https://github.com/vickysharma07/Twiggy)
-6. ⬆️ Pushed commits to [vickysharma07/Twiggy](https://github.com/vickysharma07/Twiggy)
+1. 🔀 Opened a pull request in [HSF/phoenix](https://github.com/HSF/phoenix)
+2. 💬 Commented on an issue or pull request in [HSF/phoenix](https://github.com/HSF/phoenix)
+3. 📌 Opened an issue in [HSF/phoenix](https://github.com/HSF/phoenix)
+4. 📌 Labeled an issue in [HSF/phoenix](https://github.com/HSF/phoenix)
+5. 💬 Commented on an issue or pull request in [HSF/phoenix](https://github.com/HSF/phoenix)
+6. 🍴 Forked [HSF/phoenix](https://github.com/HSF/phoenix)
 7. ⬆️ Pushed commits to [vickysharma07/Twiggy](https://github.com/vickysharma07/Twiggy)
 
 <!--END_SECTION:activity-->
